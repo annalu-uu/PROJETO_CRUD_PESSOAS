@@ -37,13 +37,13 @@ input{
 }
 
 label{
-    color: black;
+    color: rgb(209, 195, 219);
 }
 
 #div-lista-pessoas{
     width: 100%;
     min-height: 450px;
-    background-color: rgb(143, 122, 168);
+    background-color: rgb(126, 104, 151);
 }
 
 button{
