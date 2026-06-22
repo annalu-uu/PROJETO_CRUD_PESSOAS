@@ -34,6 +34,9 @@ const addPessoa = (objPessoa) => {
 
 //FUNÇÃO PARA LISTAR PESSOAS NO ARRAY
 const listPessoas = () => {
-    //PERCORRER O ARRAY pessoas COM O FOREACH
-    
+    //PERCORRER O ARRAY pessoas COM O foreach
+  pessoas.forEach((elem, i) => {
+    divLista.innerHTML += `${i} - ${elem.nome} - ${elem.idade}, ${elem.renda} <br>`
+
+})
 }
